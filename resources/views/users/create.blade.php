@@ -6,6 +6,6 @@
 <h4>Tambah User</h4>
 
 <form action="{{ route('admin.users.store') }}" method="POST">
-    @include('users.form')
+    @include('users._form')
 </form>
 @endsection
