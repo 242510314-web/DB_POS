@@ -25,16 +25,16 @@
 </form>
 
 <table class="table">
-  <thead>
+    <thead>
     <tr>
-      <th scope="col">#</th>
-      <th scope="col">Name</th>
-      <th scope="col">Email</th>
-      <th scope="col">Role</th>
-      <th scope="col">Aksi</th>
+        <th scope="col">#</th>
+        <th scope="col">Name</th>
+        <th scope="col">Email</th>
+        <th scope="col">Role</th>
+        <th scope="col">Aksi</th>
     </tr>
-  </thead>
-  <tbody>
+    </thead>
+    <tbody>
     @foreach ($users as $user)
     <tr>
         <td>{{ $users->firstItem() + $loop->index }}</td>
@@ -56,7 +56,7 @@
         </td>
     </tr>
     @endforeach
-  </tbody>
+    </tbody>
 </table>
 
 @endsection
